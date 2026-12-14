@@ -1,5 +1,2 @@
-# OS files
 .DS_Store
 Thumbs.db
-# Local secrets (never commit)
-deploy/.env
