@@ -343,6 +343,57 @@ footer p {
     opacity: 0.8;
 }
 
+/* ===== ACTIVE NAV ===== */
+.nav-link.active {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===== SKILL ANIMATION ===== */
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.skill-list li {
+    opacity: 0;
+}
+
+.skill-list li.animated {
+    opacity: 1;
+    animation: fadeInRight 0.5s ease-out both;
+}
+
+/* ===== SCROLL-TO-TOP BUTTON ===== */
+.scroll-top-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #bf5700; /* UT color */
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+    opacity: 0.8;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+}
+
 /* ===== ANIMATIONS ===== */
 @keyframes fadeIn {
     from {
@@ -357,6 +408,23 @@ footer p {
 
 .hero-content, .profile, .social-links {
     animation: fadeIn 1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .skill-list li {
+        opacity: 1;
+    }
 }
 
 /* ===== MEDIA QUERIES ===== */
