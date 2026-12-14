@@ -1,6 +1,7 @@
 # Paul Benoit's Personal Portfolio Website
 
-Responsive personal portfolio for a DevOps Engineer and Software Developer, built with HTML, CSS, and vanilla JavaScript.
+A Personal handbuilt website I built at the beginning of my career. As AI is now used for everyday tasks, I have used multiple AI tools for security fixes and modernizations.
+Read the notes below for how it all works!
 
 ## Stack
 
