@@ -1,0 +1,12 @@
+# Caddy serves only the private apps on the Tailscale interface.
+# Public status.paulbenoit36.me is reverse-proxied by Apache (see deploy/apache/).
+{
+    local_certs
+    skip_install_trust
+    auto_https off
+}
+
+:8443 {
+    tls internal
+    reverse_proxy 127.0.0.1:3000
+}
